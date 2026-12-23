@@ -4,9 +4,7 @@
 
 Exploring AI agents, intelligent automation, and practical AI applications.
 
-| Bug reports submitted | Versions tested | Course certificates |
-| :---: | :---: | :---: |
-| **09** | **06** | **03** |
+
 
 </div>
 
