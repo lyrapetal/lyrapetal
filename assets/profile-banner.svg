@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+<title id="title">LYRA | Automation × Artificial Intelligence</title><desc id="desc">First-year automation undergraduate, AI agent learner. Black and white circuit-inspired banner.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#242424" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="958" height="238" rx="12" fill="#101010" stroke="#343434" stroke-width="2"/>
+<rect x="2" y="2" width="956" height="236" rx="11" fill="url(#grid)"/>
+<g fill="none" stroke="#666" stroke-width="1.4"><path d="M20 43H82L107 19H205M940 43H878L853 19H755M20 197H82L107 221H205M940 197H878L853 221H755"/><path d="M20 80H49L69 100H163M940 80H911L891 100H797M20 160H49L69 140H163M940 160H911L891 140H797"/></g>
+<g fill="#aaa"><circle cx="205" cy="19" r="3"/><circle cx="755" cy="19" r="3"/><circle cx="205" cy="221" r="3"/><circle cx="755" cy="221" r="3"/><circle cx="163" cy="100" r="3"/><circle cx="797" cy="100" r="3"/><circle cx="163" cy="140" r="3"/><circle cx="797" cy="140" r="3"/></g>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><text x="480" y="107" font-size="60" font-weight="700" letter-spacing="18" fill="#fff">LYRA</text><text x="480" y="146" font-size="22" fill="#dedede">Automation × Artificial Intelligence</text><text x="480" y="179" font-size="14" letter-spacing="2" fill="#aaa">FIRST-YEAR UNDERGRADUATE · @LYRAPETAL</text></g>
+</svg>
